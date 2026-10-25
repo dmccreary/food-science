@@ -4,6 +4,7 @@
     "chapters": 15,
     "microsims": 31,
     "stories": 12,
+    "labs": 0,
     "glossaryTerms": 241,
     "faqs": 89,
     "quizQuestions": 150,
@@ -11,7 +12,7 @@
     "chapterReferences": 15,
     "references": 150,
     "diagrams": 30,
-    "equations": 3,
+    "equations": 5,
     "words": 192802,
     "links": 547,
     "appendices": 0,
@@ -19,6 +20,6 @@
     "developmentStage": "Not specified",
     "equivalentPages": 794
   },
-  "metricsGeneratedBy": "Book Metrics Python Program v0.08",
-  "metricsGeneratedOn": "June 03, 2026 at 12:10 PM"
+  "metricsGeneratedBy": "Book Metrics Python Program v0.10",
+  "metricsGeneratedOn": "October 25, 2026 at 01:29 PM"
 }
