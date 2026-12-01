@@ -1,7 +1,7 @@
 ---
 title: The Future Farmers - How Will We Feed 10 Billion People?
 description: Maya, Tomás, Priya, and Dr. Chen tour a cutting-edge food technology research center and discover the science of vertical farming, cultured meat, and sustainable food systems.
-image: /stories/future-farmers/cover.png
+image: stories/future-farmers/cover.png
 og:image: /stories/future-farmers/cover.png
 twitter:image: /stories/future-farmers/cover.png
 social:

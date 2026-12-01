@@ -1,7 +1,7 @@
 ---
 title: The Secret Life of Bread - Harold McGee's Kitchen Chemistry
 description: Harold McGee transforms food science by revealing the chemistry behind cooking — from the Maillard reaction to gluten networks — making every kitchen a laboratory.
-image: /stories/harold-mcgee/cover.png
+image: stories/harold-mcgee/cover.png
 og:image: /stories/harold-mcgee/cover.png
 twitter:image: /stories/harold-mcgee/cover.png
 social:

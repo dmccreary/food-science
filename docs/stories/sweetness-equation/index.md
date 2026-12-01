@@ -1,7 +1,7 @@
 ---
 title: The Sweetness Equation - Sugar, Science, and the Human Craving
 description: An investigative journey through the science and history of sugar — from colonial plantations to taste receptors — and the chemists who fought to make our food honest.
-image: /stories/sweetness-equation/cover.png
+image: stories/sweetness-equation/cover.png
 og:image: /stories/sweetness-equation/cover.png
 twitter:image: /stories/sweetness-equation/cover.png
 social:

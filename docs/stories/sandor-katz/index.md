@@ -1,7 +1,7 @@
 ---
 title: The Fermentation Revolution - Sandor Katz's Living Foods
 description: Sandor Katz, facing a life-threatening illness, discovers the ancient wisdom of fermentation and sparks a modern movement reconnecting millions with microbial food traditions.
-image: /stories/sandor-katz/cover.png
+image: stories/sandor-katz/cover.png
 og:image: /stories/sandor-katz/cover.png
 twitter:image: /stories/sandor-katz/cover.png
 social:

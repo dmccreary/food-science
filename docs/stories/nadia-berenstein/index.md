@@ -1,7 +1,7 @@
 ---
 title: The Flavor Hunters - Nadia Berenstein's Investigation Into Taste
 description: Flavor historian Nadia Berenstein investigates how modern taste was engineered — tracing artificial flavoring from 1850s Germany to the billion-dollar industry that shapes what we crave.
-image: /stories/nadia-berenstein/cover.png
+image: stories/nadia-berenstein/cover.png
 og:image: /stories/nadia-berenstein/cover.png
 twitter:image: /stories/nadia-berenstein/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: The Woman Who Froze Time - Clarence Birdseye and the Secret of Flash Freezing
 description: In the frozen Arctic, Inuit women held the secret to preserving food for months. An American naturalist watched, learned, and changed the way the entire world eats.
-image: /stories/clarence-birdseye/cover.png
+image: stories/clarence-birdseye/cover.png
 og:image: /stories/clarence-birdseye/cover.png
 twitter:image: /stories/clarence-birdseye/cover.png
 social:

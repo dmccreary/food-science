@@ -1,8 +1,8 @@
 ---
 title: List of MicroSims for Food Science
 description: A list of all the MicroSims used in the Food Science for 9th Grade course
-image: /sims/index-screen-image.png
-og:image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
+og:image: sims/index-screen-image.png
 hide:
     - toc
 ---

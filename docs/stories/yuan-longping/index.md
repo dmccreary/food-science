@@ -1,7 +1,7 @@
 ---
 title: The Rice Doctor - Yuan Longping and the Hunger That Could Not Be Ignored
 description: The extraordinary story of Yuan Longping, the Chinese agricultural scientist who developed hybrid rice against all conventional wisdom, dramatically increased global food yields, and helped feed hundreds of millions of people.
-image: /stories/yuan-longping/cover.png
+image: stories/yuan-longping/cover.png
 og:image: /stories/yuan-longping/cover.png
 twitter:image: /stories/yuan-longping/cover.png
 social:

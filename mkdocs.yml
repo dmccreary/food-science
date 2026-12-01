@@ -8,11 +8,10 @@ site_description: 'An interactive intelligent textbook for 9th grade students ex
 site_author: 'Dan Mccreary'
 site_url: 'https://dmccreary.github.io/food-science/'
 
-# Hooks — runs local Python before/after page processing
-# social_override.py lets per-page `image:` frontmatter override the auto-
-# generated social card URL for og:image and twitter:image meta tags.
+# MkDocs-only guard: warns on `mkdocs serve` (Zensical never loads it).
+# This book now also builds with Zensical -- see hooks/mkdocs_serve_warning.py.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -163,6 +162,8 @@ nav:
 # Theme configuration
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
@@ -234,17 +235,13 @@ extra_css:
 #   - js/extra.js
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
+# Substring-match globs (not prefix-anchored) -- catches variants like
+# docs/img/cover-image-prompt.md that a prefix-only glob would miss.
 exclude_docs: |
-  **/image-prompt*.md
-  **/image-prompts*.md
-  **/cover-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
   **/TODO.md
   **/index-template.md
-
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
 
 # Extra
 extra:

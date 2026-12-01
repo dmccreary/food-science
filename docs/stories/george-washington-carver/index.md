@@ -1,7 +1,7 @@
 ---
 title: The Lunch Counter Chemist - George Washington Carver's Science of Survival
 description: Discover how George Washington Carver used chemistry, curiosity, and compassion to rescue impoverished Southern farmers — and transformed a humble peanut into a revolution.
-image: /stories/george-washington-carver/cover.png
+image: stories/george-washington-carver/cover.png
 og:image: /stories/george-washington-carver/cover.png
 twitter:image: /stories/george-washington-carver/cover.png
 social:

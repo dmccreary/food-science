@@ -1,7 +1,7 @@
 ---
 title: The Mold That Saved Millions - Louis Pasteur's Invisible Revolution
 description: Follow Louis Pasteur from a tanner's son in rural France to the founder of modern microbiology — and discover how invisible microbes transformed food safety forever.
-image: /stories/louis-pasteur/cover.png
+image: stories/louis-pasteur/cover.png
 og:image: /stories/louis-pasteur/cover.png
 twitter:image: /stories/louis-pasteur/cover.png
 social:

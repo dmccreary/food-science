@@ -1,7 +1,7 @@
 ---
 title: The Battle Against Spoiled Milk - Alice Catherine Evans and Pasteurization
 description: The story of Alice Catherine Evans, the American microbiologist who discovered raw milk spreads brucellosis, fought the dairy industry for decades, and ultimately saved millions of lives through mandatory pasteurization.
-image: /stories/alice-catherine-evans/cover.png
+image: stories/alice-catherine-evans/cover.png
 og:image: /stories/alice-catherine-evans/cover.png
 twitter:image: /stories/alice-catherine-evans/cover.png
 social:

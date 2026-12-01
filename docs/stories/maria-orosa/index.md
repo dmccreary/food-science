@@ -1,7 +1,7 @@
 ---
 title: Chocolate Scientist - Maria Orosa's War on Hunger
 description: The remarkable story of Filipina food technologist Maria Ylagan Orosa, who invented banana ketchup, developed emergency rations, and risked her life to feed Filipino prisoners during WWII.
-image: /stories/maria-orosa/cover.png
+image: stories/maria-orosa/cover.png
 og:image: /stories/maria-orosa/cover.png
 twitter:image: /stories/maria-orosa/cover.png
 social:

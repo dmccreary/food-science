@@ -1,7 +1,7 @@
 ---
 title: The Scientist in the Kitchen - Hervé This and Molecular Gastronomy
 description: How a French chemist's obsession with collapsing soufflés and broken mayonnaise transformed cooking into a science — and science into an art form enjoyed worldwide.
-image: /stories/herve-this/cover.png
+image: stories/herve-this/cover.png
 og:image: /stories/herve-this/cover.png
 twitter:image: /stories/herve-this/cover.png
 social:
